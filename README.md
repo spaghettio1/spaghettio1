@@ -14,34 +14,45 @@
 
 **I turn complex spreadsheets into dashboards people trust.**
 
-As a Data Analytics Consultant at The Information Lab, I believe good data should speak for itself. I build the dashboards and pipelines that turn raw data into something people can stand behind, working across Tableau, Alteryx and Power BI.
+As a Data Analytics Consultant at The Information Lab, I believe good data should speak for itself. I build the dashboards and pipelines that turn raw data into something people can stand behind, working with Tableau PowerBI, Alteryx, and SQL
 
 <br clear="right"/>
 
+
 ## Experience
 
-**Data Analytics Consultant** · The Data School @ The Information Lab
-*July 2026 — Present*
+**Data Analytics Consultant** · The Data School @ The Information Lab <br>
+*July 2026 — Present* <br>
 Building dashboards and pipelines using the Tableau, Alteryx and Power BI ecosystems. Bridging the gap between what a client asks for and what their data can actually support.
 
-**Neuroscience and Psychology BSc** · King's College London
-*2021 — 2025*
+**Neuroscience and Psychology BSc** · King's College London <br>
+*2021 — 2025* <br>
 BPS-accredited degree with a strong quantitative focus, including statistical analysis and R/Python data modelling. Final-year project: modifying VR headsets to build a novel experimental method for studying motor skill acquisition.
 
-<!--
-## Certifications
+<br>
 
+## Certifications
+<br>
 <p>
-  <a href="YOUR_ALTERYX_CREDENTIAL_URL">
-    <img src="https://img.shields.io/badge/Alteryx-Designer_Core-EFEEEA?style=for-the-badge&logo=alteryx&logoColor=EFEEEA&labelColor=1A1A1A" alt="Alteryx certification"/>
+  <a href="https://www.credly.com/badges/87e4b4ee-a112-4997-b0b5-e5eafb1f14a7/public_url">
+    <img width="90" height="90" alt="alteryx-designer-core-certification(1)" src="https://github.com/user-attachments/assets/ac6a8633-36ea-4b44-b221-dd56753a7172" />
   </a>
-  <a href="YOUR_TABLEAU_CREDENTIAL_URL">
-    <img src="https://img.shields.io/badge/Tableau-Certified-EFEEEA?style=for-the-badge&logo=tableau&logoColor=EFEEEA&labelColor=1A1A1A" alt="Tableau certification"/>
+  <a href="https://www.credly.com/badges/1b80a520-4581-4175-9cb6-25dd0d30ce36/public_url">
+    <img width="90" height="90" alt="alteryx-designer-advanced-certification" src="https://github.com/user-attachments/assets/125de668-2703-44fc-90f4-84c975c2ade4" />
   </a>
-  <a href="YOUR_DBT_CREDENTIAL_URL">
-    <img src="https://img.shields.io/badge/dbt-Fundamentals-EFEEEA?style=for-the-badge&logo=dbt&logoColor=EFEEEA&labelColor=1A1A1A" alt="dbt Fundamentals certification"/>
+  <a href="https://trailhead.salesforce.com/en/credentials/certification-detail-print/?searchString=faUOdZlCOlFQT7mbIh8bn6U29ZTmat1YmIm14ZfPNNoR52ZzCgMFyPmsGqUv/Izk">
+    <img width="90" height="90" alt="2025-04_Badge_SF-Certified_Tab-Data-Analyst_High-Res" src="https://github.com/user-attachments/assets/9e624a35-1e1b-400b-8944-5d0dfeff7796" />
+  </a>
+  <a href="https://credentials.getdbt.com/2c4e03e9-7e7c-40e1-8b1c-b3509217195a#acc.p59qvLbE">
+    <img width="90" height="90" alt="2098819c-35ea-4f76-b80d-a5a4b9947a33" src="https://github.com/user-attachments/assets/aa5a2f49-2595-4079-a6ef-6eff96af63b9" />
+
   </a>
 </p>
+
+
+
+
+<!--
 
 ## Skills & Tools
 

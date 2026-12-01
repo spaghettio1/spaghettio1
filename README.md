@@ -10,7 +10,7 @@
 ## About ☆ﾟ. *
 
 
-<img align="right" height="170" src="https://github-readme-stats.vercel.app/api?username=spaghettio1&show_icons=true&include_all_commits=true&bg_color=EFEEEA&title_color=1A1A1A&text_color=6B6B66&icon_color=1A1A1A&border_color=D6D4CC&border_radius=10" alt="GitHub stats"/>
+<img align="right" height="170" src="https://github-stats-extended.vercel.app/api?username=spaghettio1&show_icons=true&include_all_commits=true&bg_color=EFEEEA&title_color=1A1A1A&text_color=6B6B66&icon_color=1A1A1A&border_color=D6D4CC&border_radius=10" alt="GitHub stats"/>
 
 **I turn complex databases into dashboards people trust.**
 

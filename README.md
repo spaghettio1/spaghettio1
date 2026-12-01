@@ -2,9 +2,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=800&size=25&duration=7000&pause=1000&color=181818&background=EFEEEA&center=true&vCenter=true&width=1000&height=60&lines=Data+Analytics+Consultant;SQL+%E2%80%A2+Python+%E2%80%A2+R)](https://git.io/typing-svg)
 
 <div align="center">
-<img src = "https://img.shields.io/badge/%E2%98%85-star?style=flat&label=Website&labelColor=433a33&color=e4dedc&link=www.mariaandreetti.com" alt="Static Badge">
-<img src = "https://img.shields.io/badge/%E2%98%85-star?style=flat&label=Linkedin&labelColor=433a33&color=e4dedc&link=https://www.linkedin.com/in/maria-andreetti-6a9551348" alt="Static Badge">
-<img src = "https://img.shields.io/badge/%E2%98%85-star?style=flat&label=Tableau+Public&labelColor=433a33&color=e4dedc&link=https://public.tableau.com/app/profile/maria.andreetti/vizzes" alt="Static Badge">
+<a href="https://www.mariaandreetti.com"><img src="https://img.shields.io/badge/%E2%98%85-star?style=flat&label=Website&labelColor=433a33&color=e4dedc" alt="Website"></a>
+<a href="https://www.linkedin.com/in/maria-andreetti-6a9551348"><img src="https://img.shields.io/badge/%E2%98%85-star?style=flat&label=Linkedin&labelColor=433a33&color=e4dedc" alt="LinkedIn"></a>
+<a href="https://public.tableau.com/app/profile/maria.andreetti/vizzes"><img src="https://img.shields.io/badge/%E2%98%85-star?style=flat&label=Tableau+Public&labelColor=433a33&color=e4dedc" alt="Tableau Public"></a>
 </div>
 
 ## About
@@ -34,19 +34,10 @@ BPS-accredited degree with a strong quantitative focus, including statistical an
 ## Certifications
 <br>
 <p>
-  <a href="https://www.credly.com/badges/87e4b4ee-a112-4997-b0b5-e5eafb1f14a7/public_url">
-    <img width="90" height="90" alt="alteryx-designer-core-certification(1)" src="https://github.com/user-attachments/assets/ac6a8633-36ea-4b44-b221-dd56753a7172" />
-  </a>
-  <a href="https://www.credly.com/badges/1b80a520-4581-4175-9cb6-25dd0d30ce36/public_url">
-    <img width="90" height="90" alt="alteryx-designer-advanced-certification" src="https://github.com/user-attachments/assets/125de668-2703-44fc-90f4-84c975c2ade4" />
-  </a>
-  <a href="https://trailhead.salesforce.com/en/credentials/certification-detail-print/?searchString=faUOdZlCOlFQT7mbIh8bn6U29ZTmat1YmIm14ZfPNNoR52ZzCgMFyPmsGqUv/Izk">
-    <img width="90" height="90" alt="2025-04_Badge_SF-Certified_Tab-Data-Analyst_High-Res" src="https://github.com/user-attachments/assets/9e624a35-1e1b-400b-8944-5d0dfeff7796" />
-  </a>
-  <a href="https://credentials.getdbt.com/2c4e03e9-7e7c-40e1-8b1c-b3509217195a#acc.p59qvLbE">
-    <img width="90" height="90" alt="2098819c-35ea-4f76-b80d-a5a4b9947a33" src="https://github.com/user-attachments/assets/aa5a2f49-2595-4079-a6ef-6eff96af63b9" />
-
-  </a>
+  <a href="https://www.credly.com/badges/87e4b4ee-a112-4997-b0b5-e5eafb1f14a7/public_url"><img width="90" height="90" alt="alteryx-designer-core-certification(1)" src="https://github.com/user-attachments/assets/ac6a8633-36ea-4b44-b221-dd56753a7172" /></a>
+  <a href="https://www.credly.com/badges/1b80a520-4581-4175-9cb6-25dd0d30ce36/public_url"><img width="90" height="90" alt="alteryx-designer-advanced-certification" src="https://github.com/user-attachments/assets/125de668-2703-44fc-90f4-84c975c2ade4" /></a>
+  <a href="https://trailhead.salesforce.com/en/credentials/certification-detail-print/?searchString=faUOdZlCOlFQT7mbIh8bn6U29ZTmat1YmIm14ZfPNNoR52ZzCgMFyPmsGqUv/Izk"><img width="90" height="90" alt="2025-04_Badge_SF-Certified_Tab-Data-Analyst_High-Res" src="https://github.com/user-attachments/assets/9e624a35-1e1b-400b-8944-5d0dfeff7796" /></a>
+  <a href="https://credentials.getdbt.com/2c4e03e9-7e7c-40e1-8b1c-b3509217195a#acc.p59qvLbE"><img width="90" height="90" alt="2098819c-35ea-4f76-b80d-a5a4b9947a33" src="https://github.com/user-attachments/assets/aa5a2f49-2595-4079-a6ef-6eff96af63b9" /></a>
 </p>
 
 
